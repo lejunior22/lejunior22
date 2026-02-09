@@ -1,56 +1,68 @@
 # Hi there, I'm Leandro 👋
 
-Software Engineer at Amazon, focused on **backend, distributed systems, and
-financial/compliance-driven platforms**.
+💻 **Software Engineer at Amazon**  
+☁️ Backend • Distributed Systems • Fintech & Compliance  
+📍 São Paulo, Brazil
 
-I enjoy building systems where **correctness, traceability, and reliability**
-matter — especially in environments involving money, regulation, and real
-business impact.
+I build systems where **correctness, traceability, and reliability** matter —
+especially in environments involving **money, regulation, and real business impact**.
 
 ---
 
-## About Me
+## 🧠 About Me
 
-- Backend-focused engineer with experience in **large-scale cloud systems on AWS**
-- Worked on **fintech and compliance-critical platforms** supporting multi-billion-dollar operations
-- Enjoy turning complex business and regulatory requirements into **clear, scalable systems**
-- Interested in financial infrastructure, ledgers, event-driven architectures, and system design
+- 🏗️ Backend-focused engineer with experience in **large-scale cloud systems on AWS**
+- 💳 Worked on **fintech and compliance-critical platforms** supporting multi-billion-dollar operations
+- ⚖️ Strong interest in **ledgers, money flows, auditability, and event-driven architectures**
+- 🚀 Enjoy turning complex business and regulatory requirements into **clear, scalable systems**
 
 ---
 
 ## 🔧 Technologies & Tools
 
-**Languages**
-- Java, Python, Kotlin, JavaScript, SQL
+### 🧑‍💻 Languages
+- ☕ Java  
+- 🐍 Python  
+- 💎 Ruby  
+- 🟪 Kotlin  
+- 🟨 JavaScript  
+- 🗄️ SQL  
 
-**Backend & Data**
-- Distributed systems, event-driven architectures
-- SQL databases, MongoDB, DynamoDB
-- API design, idempotency, auditability
+### 🧩 Backend & Data
+- 💎 **Ruby on Rails** (product-driven backend development)
+- 🧠 Distributed systems & event-driven architectures  
+- 🗄️ SQL databases, **MongoDB**, DynamoDB  
+- 🔁 Idempotency, auditing, traceability  
+- 🌐 API design
 
-**Cloud & Infrastructure**
-- AWS (Lambda, ECS, SQS, SNS, API Gateway, DynamoDB, CloudWatch)
-- CI/CD, monitoring, production readiness
+### ☁️ Cloud & Infrastructure
+- ☁️ **AWS** (Lambda, ECS, SQS, SNS, API Gateway, DynamoDB, CloudWatch)
+- 🔄 CI/CD pipelines
+- 📈 Monitoring & production readiness
 
-**Frontend**
-- React (when needed to support full product delivery)
+### 🎨 Frontend
+- ⚛️ React (when needed to support full product delivery)
 
 ---
 
 ## 🚀 Projects
 
-- **[betweenlines](https://github.com/lejunior22/betweenlines)**  
-  A privacy-first web application to store personal letters, memories,
-  and media — designed for things that are not meant for social media.
+### ✉️ BetweenLines
+🔗 **Website:** https://betweenlines.me  
+📦 **Repository:** https://github.com/lejunior22/betweenlines  
 
-  Focus areas:
-  - Privacy and simplicity
-  - Clear ownership of personal data
-  - Long-term memory preservation
+A **privacy-first application** to store personal letters, memories, and media  
+— built for things that are **not meant for social media**.
+
+**Tech highlights:**
+- 💎 **Ruby on Rails** backend
+- 🔒 Focus on privacy, simplicity, and emotional safety
+- 🗂️ Designed for long-term memory preservation
+- 👤 Users fully control what is kept private or shared
 
 ---
 
 ## 📫 How to reach me
 
-- GitHub: [@lejunior22](https://github.com/lejunior22)
-- LinkedIn: *(add link here if you want)*
+- 🐙 GitHub: [@lejunior22](https://github.com/lejunior22)
+- 💼 LinkedIn: [leandro-junior](https://www.linkedin.com/in/leandro-junior/)
